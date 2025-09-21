@@ -1,0 +1,89 @@
+/* Базовые настройки */
+:root {
+  --max-width: 900px;
+  --accent: #333;
+  --muted: #6b6b6b;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Roboto', Arial, sans-serif;
+  background: linear-gradient(180deg, #f3fbff 0%, #ffffff 100%);
+  color: #222;
+  line-height: 1.5;
+}
+
+/* Header */
+.site-header {
+  text-align: center;
+  padding: 24px 12px;
+  background: var(--accent);
+  color: white;
+}
+.site-header h1 {
+  font-family: 'Playfair Display', serif;
+  margin: 0;
+  font-size: 2rem;
+}
+.subtitle { margin: 6px 0 0; font-weight: 300; color: #ddd; }
+
+/* Контейнер контента */
+.content {
+  max-width: var(--max-width);
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+/* Секции */
+.about, .events, .contributions {
+  margin-bottom: 18px;
+}
+
+/* Списки */
+ol { padding-left: 1.2em; margin: 8px 0 16px; }
+ul { padding-left: 1.2em; margin: 8px 0 16px; list-style-type: square; }
+
+/* Картинка */
+.portrait {
+  text-align: center;
+  margin: 18px 0;
+}
+.portrait img {
+  max-width: 320px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  display: inline-block;
+}
+.portrait figcaption { font-size: 0.9rem; color: var(--muted); margin-top: 6px; }
+
+/* Кнопки ссылок */
+.learn-more { text-align: center; margin: 20px 0 40px; }
+.btn {
+  display: inline-block;
+  padding: 10px 14px;
+  background: var(--accent);
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  margin: 6px;
+}
+.btn.light { background: #555; opacity: 0.95; }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(0,0,0,0.12); }
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 14px;
+  border-top: 1px solid #eee;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Адаптив */
+@media (max-width: 600px) {
+  .site-header h1 { font-size: 1.5rem; }
+  .portrait img { max-width: 80%; }
+}
